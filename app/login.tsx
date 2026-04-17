@@ -11,7 +11,7 @@ export default function LoginScreen() {
   const handleLogin = () => {
     // Add your login logic here
     if (email && password) {
-      alert('Login successful!');
+      alert('Login successful!!!');
       // Navigate back to home
       router.push('/');
     } else {
